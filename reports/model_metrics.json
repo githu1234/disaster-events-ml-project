@@ -1,0 +1,112 @@
+{
+  "target": "is_major_disaster",
+  "target_classes": [
+    0,
+    1
+  ],
+  "best_baseline_model": "Decision Tree",
+  "train_test_split": {
+    "train": 0.8,
+    "test": 0.2,
+    "random_state": 42
+  },
+  "model_name": "Decision Tree",
+  "best_cv_f1_score": 1.0,
+  "best_params": {
+    "classifier__min_samples_split": 2,
+    "classifier__min_samples_leaf": 2,
+    "classifier__max_depth": 16
+  },
+  "train_metrics": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "confusion_matrix": [
+      [
+        9599,
+        0
+      ],
+      [
+        0,
+        6401
+      ]
+    ]
+  },
+  "test_metrics": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "confusion_matrix": [
+      [
+        2400,
+        0
+      ],
+      [
+        0,
+        1600
+      ]
+    ]
+  },
+  "baseline_metrics": {
+    "train": {
+      "accuracy": 0.5999375,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "confusion_matrix": [
+        [
+          9599,
+          0
+        ],
+        [
+          6401,
+          0
+        ]
+      ]
+    },
+    "test": {
+      "accuracy": 0.6,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "confusion_matrix": [
+        [
+          2400,
+          0
+        ],
+        [
+          1600,
+          0
+        ]
+      ]
+    }
+  },
+  "selected_features": [
+    "numeric__severity_level",
+    "numeric__affected_population",
+    "numeric__estimated_economic_loss_usd",
+    "numeric__loss_per_affected_person",
+    "numeric__affected_per_severity",
+    "categorical__disaster_type_Drought",
+    "categorical__disaster_type_Earthquake",
+    "categorical__disaster_type_Flood",
+    "categorical__disaster_type_Hurricane",
+    "categorical__disaster_type_Landslide",
+    "categorical__disaster_type_Volcanic Eruption",
+    "categorical__disaster_type_Wildfire",
+    "categorical__location_Chile",
+    "categorical__location_Indonesia",
+    "categorical__location_Italy",
+    "categorical__location_Japan",
+    "categorical__location_Philippines",
+    "categorical__location_Turkey",
+    "categorical__location_USA",
+    "categorical__aid_provided_No",
+    "categorical__aid_provided_Yes"
+  ],
+  "correlated_features_removed": [
+    "event_day_of_year"
+  ]
+}

@@ -1,0 +1,2 @@
+trained_at_utc,model,parameters,best_cv_f1_score,test_accuracy,test_precision,test_recall,test_f1_score
+2026-12-02T11:14:42.883043+00:00,Decision Tree,"{""classifier__max_depth"": 16, ""classifier__min_samples_leaf"": 2, ""classifier__min_samples_split"": 2}",1.0,1.0,1.0,1.0,1.0

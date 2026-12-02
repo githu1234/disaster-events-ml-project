@@ -1,0 +1,7 @@
+model,cv_f1_score,train_accuracy,test_accuracy,train_f1_score,test_f1_score,overfitting,remarks
+Baseline,,0.5999375,0.6,0.0,0.0,False,Baseline model
+Logistic Regression,0.9996092956347407,0.9996875,0.9995,0.9996092834258029,0.9993746091307066,False,Comparison model
+Decision Tree,1.0,1.0,1.0,1.0,1.0,False,Best cross-validation F1
+Random Forest,0.9996092956347407,1.0,0.9995,1.0,0.9993746091307066,False,Comparison model
+SVM,0.9996092956347407,0.9996875,0.9995,0.9996092834258029,0.9993746091307066,False,Comparison model
+Naive Bayes,0.9429928472135757,0.95375,0.9485,0.943476932477849,0.9371951219512196,False,Comparison model

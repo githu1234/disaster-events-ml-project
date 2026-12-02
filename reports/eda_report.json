@@ -1,0 +1,50 @@
+{
+  "rows": 20000,
+  "columns": 13,
+  "duplicate_rows_removed": 0,
+  "missing_cells": 0,
+  "target_counts": {
+    "0": 11999,
+    "1": 8001
+  },
+  "numeric_skewness": {
+    "event_id": 0.0,
+    "latitude": -1.1056461693168012,
+    "longitude": -0.49710865573595286,
+    "severity_level": -0.0031332241009429575,
+    "affected_population": 0.08777952070688584,
+    "estimated_economic_loss_usd": 0.8746369133142001,
+    "response_time_hours": -0.009636829248276408,
+    "infrastructure_damage_index": 0.10080022136953323
+  },
+  "feature_means_by_target": {
+    "latitude": {
+      "0": 18.909973775807646,
+      "1": 18.509617124060945
+    },
+    "longitude": {
+      "0": 42.46691949781185,
+      "1": 41.2413467071049
+    },
+    "severity_level": {
+      "0": 3.493874489540795,
+      "1": 8.481814773153356
+    },
+    "affected_population": {
+      "0": 17806.367947328945,
+      "1": 42390.497437820275
+    },
+    "estimated_economic_loss_usd": {
+      "0": 3107868.1130852574,
+      "1": 7415341.01080365
+    },
+    "response_time_hours": {
+      "0": 36.42221518459871,
+      "1": 36.29085364329459
+    },
+    "infrastructure_damage_index": {
+      "0": 0.459311609300775,
+      "1": 0.7042669666291713
+    }
+  }
+}
