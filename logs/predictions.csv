@@ -1,0 +1,1 @@
+timestamp_utc,disaster_type,location,latitude,longitude,date,severity_level,affected_population,estimated_economic_loss_usd,response_time_hours,aid_provided,infrastructure_damage_index,predicted_label
